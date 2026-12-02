@@ -52,6 +52,10 @@ Tohoku University
 
 # Join our team {#join-our-team}
 
+::: {style="font-size: 1.3rem;"}
+[**We are currently recruiting a PhD student!**](phd_ad.qmd)
+:::
+
 We are looking for **doctoral students** who are interested in the epidemiology and/or demography of population aging. We also welcome inquiries from **early-career researchers who are considering applying for a JSPS Postdoctoral Fellowship with our group as the host**. We welcome applicants from diverse backgrounds, whether in public health, social sciences, statistics, clinical practice, or other fields.  
 
 Depending on the availability of research funding, such as external grants, we may also be able to employ **postdoctoral researchers**, and to employ **doctoral students as research assistants (RAs)** in addition to the support from the LEAP Program (see below). If you are interested, please feel free to contact Shunsuke Murata at any time.

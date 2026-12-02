@@ -1,0 +1,141 @@
+---
+title: "Prospective PhD Student Opportunity"
+format:
+  html:
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+execute:
+  warning: false
+  message: false
+  echo: false
+editor_options:
+  chunk_output_type: console
+---
+
+```{=html}
+<style>
+h2 {
+  color: #000000;
+  border-bottom: 2px solid #d6e8ea;
+  padding-bottom: 0.35rem;
+}
+</style>
+```
+
+**Epidemiology, Healthy Aging & Population Health**
+
+**Tohoku University, Japan \| October 2027 Enrollment**
+
+## Position
+
+We are looking for a motivated prospective PhD student interested in epidemiology, healthy aging, longevity, and population health.
+
+Research will focus on mortality, healthy life expectancy, and care dependency using large-scale population-based data, with potential opportunities for international research collaboration.
+
+Promoting healthy aging and addressing the complex challenges associated with population aging require insights from multiple disciplines and perspectives. We therefore welcome applicants from diverse academic and professional backgrounds who are interested in approaching these challenges from different angles.
+
+<!-- **Research Host:** Shunsuke Murata, PhD   -->
+<!-- Assistant Professor at Tohoku University, with dual affiliations at the Frontier Research Institute for Interdisciplinary Sciences (FRIS) and the Department of International and Community Oral Health, Graduate School of Dentistry -->
+
+## Graduate School and Research Environment
+
+Doctoral enrollment is expected to be through the [Graduate School of Dentistry at Tohoku University](https://www.dent.tohoku.ac.jp/english/). The standard duration of the doctoral program is four years.
+
+Although the graduate school is based in dentistry, our research takes a broader public health and epidemiological perspective, with a particular focus on healthy aging, longevity, and population health.
+
+Applicants from diverse academic backgrounds are welcome, and prior training in dentistry is not required to express interest. The doctoral research will be developed in accordance with the graduate school's academic requirements.
+
+**Student Life in Sendai**
+
+Sendai is a compact and student-friendly city that combines convenient urban living with easy access to nature. Tohoku University provides support for international students in areas such as housing, healthcare, administrative procedures, and daily life. Prospective applicants can learn more about studying and living in Sendai through the [Graduate School of Dentistry's University Life page](https://www.dent.tohoku.ac.jp/english/students/life/).
+
+## Qualifications
+
+**Required** 
+
+- Master's degree in Epidemiology, Public Health, Biostatistics, Demography, Statistics, or a related field (or expected completion before enrollment). 
+- Experience in quantitative data analysis with R (or STATA). 
+- Basic knowledge of epidemiological or statistical methods. 
+- Good English communication skills. 
+- Strong motivation to pursue a PhD.
+
+As a general guide, English proficiency equivalent to a Duolingo English Test score of approximately 100 or above is desirable, but this is not a requirement for the initial expression of interest. An external English proficiency test score is required at the time of formal application to the Graduate School of Dentistry. Accepted tests, score validity periods, and other requirements are subject to the official admission guidelines in effect at the time of application.
+
+**Preferred**   
+
+- Experience in cohort studies or demographic analysis.
+
+**Japanese Language and Living Support**
+
+Japanese language proficiency is not required for research activities. While some knowledge of Japanese may be helpful for daily life in Japan, we will do our best to support international students in settling into life in Japan, in cooperation with relevant university offices and staff.
+
+## Financial Support
+
+**Estimated total annual financial support: approximately JPY 3 million**
+
+This is expected to include:
+
+- **[LEAP doctoral research stipend](https://pgd.tohoku.ac.jp/english/rpc/LEAP.html)**: Approximately JPY 1.27 million per year for eligible students.
+- **Research Assistant (RA) employment:** We also plan to employ the selected candidate as a paid Research Assistant to provide additional financial support.
+
+The total amount is an estimate.
+
+**Additional Funding Opportunities**
+
+Students may be eligible for higher levels of financial support through competitive doctoral programs, including Tohoku University's [Division for Interdisciplinary Advanced Research and Education (DIARE)](https://web.tohoku.ac.jp/diare/) (website in Japanese; browser translation may be used), as well as through external fellowships such as the [Japan Society for the Promotion of Science (JSPS) Research Fellowships for Young Scientists (DC1 and DC2)](https://www.jsps.go.jp/english/e-pd/).
+
+**We strongly encourage applications for these competitive programs and fellowships and will actively support students in preparing their applications.**
+
+All amounts are indicative. Eligibility requirements and restrictions on combining funding schemes apply. Tuition and admission fees are separate.
+
+## Enrollment and Starting Date
+
+**Expected PhD enrollment: October 2027**, through the Graduate School of Dentistry, subject to university confirmation and successful completion of the official doctoral entrance examination.
+
+**Possibility of Early Employment as a Research Technician**
+
+An earlier start as a paid Research Technician before PhD enrollment may be possible, depending on mutual agreement, university regulations, available funding, and visa and immigration requirements.
+
+If you are interested in this possibility, please feel free to discuss it with us during the application process.
+
+## Application Deadline and Selection Timeline
+
+**Application deadline: February 15, 2027 (23:59 Japan Standard Time)**
+
+Applications will be reviewed as they arrive. The application period may end earlier if a suitable candidate is found, or be extended if needed.
+
+## Application Materials
+
+Interested candidates should submit:
+
+1.  **Curriculum Vitae (CV)**
+2.  **Statement of motivation and research interests** (approximately one page)
+3.  **Summary of statistical analysis and research experience**, including software used
+4.  **Master's thesis abstract or relevant publication** (if available)
+5.  **Contact details of at least one academic or professional referee (required; a second is optional)**
+
+For each referee, please provide their name, position, affiliation, email address, and relationship to you.
+
+Referees will only be contacted with the applicant's prior consent. Recommendation letters are not required at the initial stage.
+
+Shortlisted candidates may be invited to an online interview.
+
+**Important Note on the Application Process**
+
+This is a preliminary selection process conducted directly with the prospective research supervisor and is separate from Tohoku University's official graduate school admission process. Candidates interested in joining the research group will subsequently need to apply formally to the university and successfully pass the required doctoral entrance examination. Please consult the [official doctoral admissions information](https://www.dent.tohoku.ac.jp/english/admission/doctoral/) for current requirements. Preliminary selection does not guarantee admission to the PhD program.
+
+## Contact
+
+**Shunsuke Murata, PhD**\
+Assistant Professor\
+i) Frontier Research Institute for Interdisciplinary Sciences (FRIS)\
+ii) Department of International and Community Oral Health, Graduate School of Dentistry\
+Tohoku University, Sendai, Japan
+
+Website: [https://shunsukemurata.github.io/](https://shunsukemurata.github.io/)\
+Email: [shunsuke.murata@tohoku.ac.jp](mailto:shunsuke.murata@tohoku.ac.jp)
+
+------------------------------------------------------------------------
+
+*This announcement is an invitation for expressions of interest. Doctoral admission, employment, and financial support are subject to separate university procedures and approvals.*

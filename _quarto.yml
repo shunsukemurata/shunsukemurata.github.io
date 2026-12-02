@@ -27,7 +27,7 @@ website:
           href: index.qmd#about
         - text: "Member"
           href: index.qmd#member
-        - text: "Join our team"
+        - text: "Join our team (recruiting now!)"
           href: index.qmd#join-our-team
         - text: "Publications"
           href: index.qmd#publications
@@ -40,7 +40,7 @@ website:
           href: ja/index.qmd#about
         - text: "メンバー"
           href: ja/index.qmd#member
-        - text: "募集"
+        - text: "募集 (現在募集中！)"
           href: ja/index.qmd#join-our-team
         - text: "研究業績"
           href: ja/index.qmd#publications

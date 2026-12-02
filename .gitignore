@@ -22,7 +22,11 @@
 # Whitelist Quarto and analysis files
 !index.qmd
 
+!ja/index.qmd
 !index_ja.qmd
+
+!phd_ad.qmd
+!ja/phd_ad.qmd
 
 !styles.css
 
