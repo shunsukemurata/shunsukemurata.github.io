@@ -36,6 +36,7 @@ Research will focus on mortality, healthy life expectancy, and care dependency u
 Promoting healthy aging and addressing the complex challenges associated with population aging require insights from multiple disciplines and perspectives. We therefore welcome applicants from diverse academic and professional backgrounds who are interested in approaching these challenges from different angles.
 
 <!-- **Research Host:** Shunsuke Murata, PhD   -->
+
 <!-- Assistant Professor at Tohoku University, with dual affiliations at the Frontier Research Institute for Interdisciplinary Sciences (FRIS) and the Department of International and Community Oral Health, Graduate School of Dentistry -->
 
 ## Graduate School and Research Environment
@@ -52,17 +53,17 @@ Sendai is a compact and student-friendly city that combines convenient urban liv
 
 ## Qualifications
 
-**Required** 
+**Required**
 
-- Master's degree in Epidemiology, Public Health, Biostatistics, Demography, Statistics, or a related field (or expected completion before enrollment). 
-- Experience in quantitative data analysis with R (or STATA). 
-- Basic knowledge of epidemiological or statistical methods. 
-- Good English communication skills. 
+- Master's degree in Epidemiology, Public Health, Biostatistics, Demography, Statistics, or a related field (or expected completion before enrollment).
+- Experience in quantitative data analysis with R (or STATA).
+- Basic knowledge of epidemiological or statistical methods.
+- Good English communication skills.
 - Strong motivation to pursue a PhD.
 
 As a general guide, English proficiency equivalent to a Duolingo English Test score of approximately 100 or above is desirable, but this is not a requirement for the initial expression of interest. An external English proficiency test score is required at the time of formal application to the Graduate School of Dentistry. Accepted tests, score validity periods, and other requirements are subject to the official admission guidelines in effect at the time of application.
 
-**Preferred**   
+**Preferred**
 
 - Experience in cohort studies or demographic analysis.
 
@@ -76,7 +77,7 @@ Japanese language proficiency is not required for research activities. While som
 
 This is expected to include:
 
-- **[LEAP doctoral research stipend](https://pgd.tohoku.ac.jp/english/rpc/LEAP.html)**: Approximately JPY 1.27 million per year for eligible students.
+- [**LEAP doctoral research stipend**](https://pgd.tohoku.ac.jp/english/rpc/LEAP.html): Approximately JPY 1.27 million per year for eligible students.
 - **Research Assistant (RA) employment:** We also plan to employ the selected candidate as a paid Research Assistant to provide additional financial support.
 
 The total amount is an estimate.
@@ -104,6 +105,12 @@ If you are interested in this possibility, please feel free to discuss it with u
 **Application deadline: February 15, 2027 (23:59 Japan Standard Time)**
 
 Applications will be reviewed as they arrive. The application period may end earlier if a suitable candidate is found, or be extended if needed.
+
+### How to Apply
+
+Please submit your application using the online form below.
+
+[**Apply Here – Online Application Form**](https://docs.google.com/forms/d/e/1FAIpQLSe2Sv-WVRneqjWkqot9teFL-haWQqistqYLwBp5FKwOfPQO-Q/viewform?usp=dialog)
 
 ## Application Materials
 
@@ -133,8 +140,8 @@ i) Frontier Research Institute for Interdisciplinary Sciences (FRIS)\
 ii) Department of International and Community Oral Health, Graduate School of Dentistry\
 Tohoku University, Sendai, Japan
 
-Website: [https://shunsukemurata.github.io/](https://shunsukemurata.github.io/)\
-Email: [shunsuke.murata@tohoku.ac.jp](mailto:shunsuke.murata@tohoku.ac.jp)
+Website: <https://shunsukemurata.github.io/>\
+Email: [shunsuke.murata\@tohoku.ac.jp](mailto:shunsuke.murata@tohoku.ac.jp)
 
 ------------------------------------------------------------------------
 

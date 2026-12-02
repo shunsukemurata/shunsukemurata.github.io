@@ -52,9 +52,9 @@ Tohoku University
 
 # Join our team {#join-our-team}
 
-<!-- ::: {style="font-size: 1.3rem;"} -->
-<!-- [**We are currently recruiting a PhD student!**](phd_ad.qmd) -->
-<!-- ::: -->
+::: {style="font-size: 1.3rem;"}
+[**We are currently recruiting a PhD student!**](phd_ad.qmd)
+:::
 
 We are looking for **doctoral students** who are interested in the epidemiology and/or demography of population aging. We also welcome inquiries from **early-career researchers who are considering applying for a JSPS Postdoctoral Fellowship with our group as the host**. We welcome applicants from diverse backgrounds, whether in public health, social sciences, statistics, clinical practice, or other fields.  
 
