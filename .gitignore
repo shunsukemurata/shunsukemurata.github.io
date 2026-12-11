@@ -44,3 +44,16 @@
 # Whitelist logo folder
 !logo/
 !logo/**
+
+
+# Whitelist GitHub Actions
+!.github/
+!.github/**
+
+# Whitelist all Quarto pages (members etc.)
+!*.qmd
+!**/*.qmd
+
+# Whitelist member folders (photos etc.)
+!members/
+!members/**
